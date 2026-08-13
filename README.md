@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **German, English, .NET, Angular**
 - 📝 I regularly write articles on [what is new in Angular and .NET ?](what is new in angular and dotnet ?)
-- 💬 Ask me about **Angular , React, Nodejs **
+- 💬 Ask me about **Angular , React, Nodejs**
 - 📫 How to reach me **salmaom3r@gmail.com**
 - ⚡ Fun fact **I'm a talented artist, I can draw you**
 
